@@ -101,10 +101,10 @@ const vi = {
     subtitle: 'Lịch trình trong ngày',
     items: [
       { time: '12:00', title: 'Nhận phòng', note: 'Sớm nếu phòng sẵn sàng', icon: 'hotel' },
-      { time: '15:30', title: 'Đón khách', note: 'Chụp ảnh lưu niệm', icon: 'welcome' },
-      { time: '16:45', title: 'Lễ thành hôn', note: 'Ngoài trời, Sky Bar tầng 17', icon: 'rings' },
-      { time: '17:30', title: 'Tiệc buffet', note: 'Lan Hạ Sky Bar, tầng 17', icon: 'dinner' },
-      { time: '19:30', title: 'Sinh hoạt tự do', note: 'Giao lưu, hoạt động tự chọn', icon: 'leisure' },
+      { time: '15:00', title: 'Đón khách', note: 'Chụp ảnh lưu niệm', icon: 'welcome' },
+      { time: '16:15', title: 'Lễ thành hôn', note: 'Ngoài trời, Sky Bar tầng 17', icon: 'rings' },
+      { time: '18:00', title: 'Tiệc buffet', note: 'Lan Hạ Sky Bar, tầng 17', icon: 'dinner' },
+      { time: '20:00', title: 'Sinh hoạt tự do', note: 'Giao lưu, hoạt động tự chọn', icon: 'leisure' },
     ],
   },
 
